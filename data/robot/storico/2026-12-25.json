@@ -1,0 +1,1934 @@
+{
+ "quando": "2026-12-25T12:08:31.476Z",
+ "giorno": "2026-12-25",
+ "versione": 1,
+ "scoperte": [
+  {
+   "argomento": "superheroes",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 4,
+   "esempiScoperta": [
+    {
+     "id": "4UDYzWooogg",
+     "titolo": "Ranking Best Of Superheroes",
+     "canale": "123RRank",
+     "views": 4730824
+    },
+    {
+     "id": "Hzx47Wh8xho",
+     "titolo": "Ranking Best Doomsday Superheroes",
+     "canale": "RankComic",
+     "views": 1721929
+    },
+    {
+     "id": "RAOFVzSsEfA",
+     "titolo": "Ranking Best Of Doomsday Superheroes 🦸",
+     "canale": "ToastedRanks",
+     "views": 1916136
+    }
+   ],
+   "votoVeloce": 75,
+   "voto": 87,
+   "giudizio": "Sì, vale la pena",
+   "tipo": "sicura",
+   "viralita": 72,
+   "opportunita": 83,
+   "replicabilita": 77,
+   "andamento": "cresce",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "si",
+   "shorts": 196,
+   "canaliTrovati": 93,
+   "viewsTipicheNormale": 36057,
+   "durataMigliori": 25,
+   "piccoliSopra10k": {
+    "quanti": 39,
+    "su": 56
+   },
+   "paroleForti": [
+    "almost",
+    "parkour",
+    "abilities",
+    "recortador",
+    "impressive"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "il tema sta crescendo",
+     "punti": 5
+    },
+    {
+     "motivo": "funziona in più lingue: si capisce senza parole",
+     "punti": 5
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "EBaUJz9Sv4Q",
+     "titolo": "Ranking the Funniest Spider-Man Fails Ever 😂🕷️ #shorts #shortsfeed #ranking #spiderman #funny",
+     "canale": "RankVerse",
+     "iscritti": 28900,
+     "views": 13575430,
+     "vpd": 89260,
+     "xCanale": 90.9,
+     "durata": 33,
+     "link": "https://www.youtube.com/shorts/EBaUJz9Sv4Q"
+    },
+    {
+     "id": "0l7AghXIQ4Q",
+     "titolo": "Ranking Epic Superheroes Moments 🐂🔥 #shorts",
+     "canale": "Topzy",
+     "iscritti": 8350,
+     "views": 18900894,
+     "vpd": 641487,
+     "xCanale": 44.8,
+     "durata": 25,
+     "link": "https://www.youtube.com/shorts/0l7AghXIQ4Q"
+    },
+    {
+     "id": "ld7I34xpMt4",
+     "titolo": "Ranking Recortador Superheroes Moments 🦬",
+     "canale": "Rankizard",
+     "iscritti": 231000,
+     "views": 7355832,
+     "vpd": 127277,
+     "xCanale": 29.9,
+     "durata": 23,
+     "link": "https://www.youtube.com/shorts/ld7I34xpMt4"
+    },
+    {
+     "id": "Ad6yLHZop4c",
+     "titolo": "Ranking Impressive Superheroes Moments",
+     "canale": "CloudRank",
+     "iscritti": 59800,
+     "views": 11084369,
+     "vpd": 187757,
+     "xCanale": 28.2,
+     "durata": 25,
+     "link": "https://www.youtube.com/shorts/Ad6yLHZop4c"
+    },
+    {
+     "id": "kHJ5jdNJlGc",
+     "titolo": "Ranking Parkour Superheroes Pt 5",
+     "canale": "Preaxher Ranks",
+     "iscritti": 35400,
+     "views": 10779378,
+     "vpd": 287086,
+     "xCanale": 27.1,
+     "durata": 25,
+     "link": "https://www.youtube.com/shorts/kHJ5jdNJlGc"
+    }
+   ],
+   "creditiUsati": 608,
+   "ricerca": "profonda"
+  },
+  {
+   "argomento": "uncanny",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 4,
+   "esempiScoperta": [
+    {
+     "id": "MnwvymBy9B4",
+     "titolo": "Ranking Best Of Uncanny Rubik’s Cube Designs #usa",
+     "canale": "Call Me Zujman",
+     "views": 2586463
+    },
+    {
+     "id": "R9bxpW5JjtY",
+     "titolo": "Ranking INSANE UNCANNY SHARPNESS 💀🗿",
+     "canale": "Xavero Ranks",
+     "views": 1555875
+    },
+    {
+     "id": "n9utR_bCH3Y",
+     "titolo": "Ranking Uncanny Dad Strength Moments #funny",
+     "canale": "MrRanker",
+     "views": 967749
+    }
+   ],
+   "votoVeloce": 87,
+   "voto": 86,
+   "giudizio": "Sì, vale la pena",
+   "tipo": "sicura",
+   "viralita": 85,
+   "opportunita": 61,
+   "replicabilita": 80,
+   "andamento": "cresce",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "si",
+   "shorts": 137,
+   "canaliTrovati": 116,
+   "viewsTipicheNormale": 28639,
+   "durataMigliori": 35,
+   "piccoliSopra10k": {
+    "quanti": 25,
+    "su": 49
+   },
+   "paroleForti": [
+    "strength",
+    "sharpness",
+    "aiming"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "il tema sta crescendo",
+     "punti": 5
+    },
+    {
+     "motivo": "funziona in più lingue: si capisce senza parole",
+     "punti": 5
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "eWb2yuNBaxI",
+     "titolo": "Ranking The Most Uncanny Sharpness Moments 😳🔥 #Shorts",
+     "canale": "DARK  SOUL GAME",
+     "iscritti": 9300,
+     "views": 2378968,
+     "vpd": 336532,
+     "xCanale": 85.1,
+     "durata": 31,
+     "link": "https://www.youtube.com/shorts/eWb2yuNBaxI"
+    },
+    {
+     "id": "R1KGM8gq8m0",
+     "titolo": "Ranking Uncanny Knife Moments (Wait for #1!)🔪🤯#shorts #usa #viral",
+     "canale": "Ranking Clubs",
+     "iscritti": 415,
+     "views": 273681,
+     "vpd": 5272,
+     "xCanale": 32.1,
+     "durata": 70,
+     "link": "https://www.youtube.com/shorts/R1KGM8gq8m0"
+    },
+    {
+     "id": "Hvrl0iEprUI",
+     "titolo": "Ranking Best of Uncanny Strength Moments",
+     "canale": "Mr. Clip",
+     "iscritti": 29000,
+     "views": 8091175,
+     "vpd": 1686514,
+     "xCanale": 30.3,
+     "durata": 38,
+     "link": "https://www.youtube.com/shorts/Hvrl0iEprUI"
+    },
+    {
+     "id": "L6kz2ppseJY",
+     "titolo": "RANKING THE BEST UNCANNY STRENGTH MOMENTS",
+     "canale": "SPONGEE RANKz",
+     "iscritti": 3000,
+     "views": 564578,
+     "vpd": 111429,
+     "xCanale": 24.9,
+     "durata": 30,
+     "link": "https://www.youtube.com/shorts/L6kz2ppseJY"
+    },
+    {
+     "id": "oZ5v7FYEXBo",
+     "titolo": "Ranking Best Uncanny Sharpness Moments 🔪 #usa",
+     "canale": "Marty KG",
+     "iscritti": 246000,
+     "views": 32720893,
+     "vpd": 3684567,
+     "xCanale": 22.4,
+     "durata": 27,
+     "link": "https://www.youtube.com/shorts/oZ5v7FYEXBo"
+    }
+   ],
+   "creditiUsati": 607,
+   "ricerca": "profonda"
+  },
+  {
+   "argomento": "christmas",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 19,
+   "esempiScoperta": [
+    {
+     "id": "ST-o40iW7p8",
+     "titolo": "Ranking The Funniest Christmas Family Games 🎄🎅",
+     "canale": "MaxiRanks",
+     "views": 19201765
+    },
+    {
+     "id": "Y65zulhpvq0",
+     "titolo": "Best Christmas Gift Ranking Part 3",
+     "canale": "RankMas",
+     "views": 2698889
+    },
+    {
+     "id": "I25bqaYRk28",
+     "titolo": "Rank These Christmas Gifts (BLINDLY) #shorts #christmas #holiday #ranking",
+     "canale": "Makeshift Project",
+     "views": 1338505
+    }
+   ],
+   "votoVeloce": 86,
+   "voto": 77,
+   "giudizio": "Sì, vale la pena",
+   "tipo": "sicura",
+   "viralita": 80,
+   "opportunita": 60,
+   "replicabilita": 75,
+   "andamento": "cresce",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "nonControllato",
+   "shorts": 127,
+   "canaliTrovati": 109,
+   "viewsTipicheNormale": 2346,
+   "durataMigliori": 30,
+   "piccoliSopra10k": {
+    "quanti": 23,
+    "su": 74
+   },
+   "paroleForti": [
+    "funniest",
+    "gift",
+    "games",
+    "reactions",
+    "gifts"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "il tema sta crescendo",
+     "punti": 5
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "VAVnc311Hyk",
+     "titolo": "Ranking Best Presents Fails😭#presents #shorts #funny #funnyvideos",
+     "canale": "Rank Empire 👑",
+     "iscritti": 1000,
+     "views": 1592556,
+     "vpd": 51260,
+     "xCanale": 92.3,
+     "durata": 36,
+     "link": "https://www.youtube.com/shorts/VAVnc311Hyk"
+    },
+    {
+     "id": "AVQvNut-2XY",
+     "titolo": "Ranking The Funniest Christmas Tree Fail Moments 🎄",
+     "canale": "Pixie Peeks",
+     "iscritti": 23900,
+     "views": 7476479,
+     "vpd": 266171,
+     "xCanale": 36.7,
+     "durata": 20,
+     "link": "https://www.youtube.com/shorts/AVQvNut-2XY"
+    },
+    {
+     "id": "gP34-bnWdzE",
+     "titolo": "Ranking Funniest Christmas Gift Reactions (#1 😭)",
+     "canale": "Did It Pass?",
+     "iscritti": 7750,
+     "views": 11171403,
+     "vpd": 561145,
+     "xCanale": 34,
+     "durata": 25,
+     "link": "https://www.youtube.com/shorts/gP34-bnWdzE"
+    },
+    {
+     "id": "D6j5mpgfuWQ",
+     "titolo": "Ranking the funniest Christmas gifts #shorts #shortvideo",
+     "canale": "facsticts ",
+     "iscritti": 1050000,
+     "views": 15639809,
+     "vpd": 15639809,
+     "xCanale": 29.3,
+     "durata": 26,
+     "link": "https://www.youtube.com/shorts/D6j5mpgfuWQ"
+    },
+    {
+     "id": "ALo0jVYoBcQ",
+     "titolo": "FUNNY CHRISTMAS GIFT IDEAS 2026 🎁😂",
+     "canale": "ClipMan",
+     "iscritti": 107000,
+     "views": 37581644,
+     "vpd": 2618042,
+     "xCanale": 24.4,
+     "durata": 36,
+     "link": "https://www.youtube.com/shorts/ALo0jVYoBcQ"
+    }
+   ],
+   "creditiUsati": 609,
+   "ricerca": "profonda"
+  },
+  {
+   "argomento": "beautiful",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 4,
+   "esempiScoperta": [
+    {
+     "id": "omMzUNmLvgs",
+     "titolo": "Ranking The Funniest Beautiful Things Cover #usa #funnyvideo #shorts",
+     "canale": "Mush Ranks",
+     "views": 1485524
+    },
+    {
+     "id": "NjdmwKGSTyc",
+     "titolo": "TOP 10 MOST BEAUTIFUL GIRLS IN BIGG BOSS HISTORY 😍🔥 | PART 1 #BiggBoss #Shorts",
+     "canale": "SOUD ORBIT",
+     "views": 1151411
+    },
+    {
+     "id": "M52vGBEsd1s",
+     "titolo": "😱Top 10 Most Beautiful Actress & Their Daughter Ranking😱 #shorts",
+     "canale": "Filmyfiles",
+     "views": 733002
+    }
+   ],
+   "voto": 72,
+   "giudizio": "Sì, vale la pena",
+   "tipo": "sicura",
+   "viralita": 52,
+   "opportunita": 64,
+   "replicabilita": 100,
+   "andamento": "stabile",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "nonControllato",
+   "shorts": 36,
+   "canaliTrovati": 34,
+   "viewsTipicheNormale": 108100,
+   "durataMigliori": 59,
+   "piccoliSopra10k": {
+    "quanti": 11,
+    "su": 11
+   },
+   "paroleForti": [
+    "cover",
+    "singing"
+   ],
+   "aggiustamenti": [],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "z7RbT3wsxdA",
+     "titolo": "Top 10 most beautiful 😍 faces in the world 🌎 2026 #top10 #beautiful #world #viral #shorts",
+     "canale": "Top Ten Ranking",
+     "iscritti": 3980,
+     "views": 98372,
+     "vpd": 16728,
+     "xCanale": 145.6,
+     "durata": 37,
+     "link": "https://www.youtube.com/shorts/z7RbT3wsxdA"
+    },
+    {
+     "id": "0LqKvqgSzg8",
+     "titolo": "Best beautiful things cover Ranking",
+     "canale": "COVER MUSIC🎧 PASSION 💥",
+     "iscritti": 45700,
+     "views": 3815719,
+     "vpd": 201653,
+     "xCanale": 88.1,
+     "durata": 64,
+     "link": "https://www.youtube.com/shorts/0LqKvqgSzg8"
+    },
+    {
+     "id": "M52vGBEsd1s",
+     "titolo": "😱Top 10 Most Beautiful Actress & Their Daughter Ranking😱 #shorts",
+     "canale": "Filmyfiles",
+     "iscritti": 2760,
+     "views": 733002,
+     "vpd": 428191,
+     "xCanale": 61.5,
+     "durata": 143,
+     "link": "https://www.youtube.com/shorts/M52vGBEsd1s"
+    },
+    {
+     "id": "m58dR8fyUaQ",
+     "titolo": "Ranking The Best Beautiful Things Cover Benson Boone #shortvideo #beautifulthings#bensonboone #viral",
+     "canale": "Cover Music Viral 🎻🎺 And Dance 07",
+     "iscritti": 19800,
+     "views": 2258590,
+     "vpd": 147644,
+     "xCanale": 46.1,
+     "durata": 42,
+     "link": "https://www.youtube.com/shorts/m58dR8fyUaQ"
+    },
+    {
+     "id": "Y5fMDeXabpU",
+     "titolo": "BEAUTIFUL THINGS ❤️🎤 | ULTIMATE COVER RANKING – 4 SINGERS, ONE SONG! 🏆🔥",
+     "canale": "    The Legends Stage",
+     "iscritti": 32500,
+     "views": 11256573,
+     "vpd": 2339386,
+     "xCanale": 35.3,
+     "durata": 18,
+     "link": "https://www.youtube.com/shorts/Y5fMDeXabpU"
+    }
+   ],
+   "creditiUsati": 304,
+   "ricerca": "veloce"
+  },
+  {
+   "argomento": "roblox",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 5,
+   "esempiScoperta": [
+    {
+     "id": "GdurCKwy7Ow",
+     "titolo": "ranking the best roblox boat moments",
+     "canale": "Tanks",
+     "views": 5220527
+    },
+    {
+     "id": "pFVUFduhvD4",
+     "titolo": "Ranking roblox villain moments | Roblox Force #shorts #roblox",
+     "canale": "Roblox Force",
+     "views": 613387
+    },
+    {
+     "id": "yBe1tzD4Ieo",
+     "titolo": "Ranking The Funniest Roblox Goof Moments Pt.2",
+     "canale": "Game Chuds",
+     "views": 292352
+    }
+   ],
+   "voto": 69,
+   "giudizio": "Sì, vale la pena",
+   "tipo": "sicura",
+   "viralita": 45,
+   "opportunita": 78,
+   "replicabilita": 91,
+   "andamento": "cala",
+   "sicurezza": "verde",
+   "motiviRischio": [
+    "armi"
+   ],
+   "senzaLingua": "si",
+   "shorts": 105,
+   "canaliTrovati": 76,
+   "viewsTipicheNormale": 175329,
+   "durataMigliori": 49,
+   "piccoliSopra10k": {
+    "quanti": 17,
+    "su": 17
+   },
+   "paroleForti": [
+    "funniest",
+    "mimic",
+    "jumpscares",
+    "gilla",
+    "party"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "il tema sta calando",
+     "punti": -7
+    },
+    {
+     "motivo": "funziona in più lingue: si capisce senza parole",
+     "punti": 5
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "o-RmnyOcg_8",
+     "titolo": "Ranking top 4 Funny moments in Roblox...#roblox #usa #gaming #roboxshorts #rblx",
+     "canale": "Rblox RG",
+     "iscritti": 104000,
+     "views": 3494700,
+     "vpd": 550275,
+     "xCanale": 75.1,
+     "durata": 64,
+     "link": "https://www.youtube.com/shorts/o-RmnyOcg_8"
+    },
+    {
+     "id": "V3BTSkBI3aQ",
+     "titolo": "Ranking The Funniest Mimic Party Moments 😂💀 #shorts #mimicparty #roblox #ranking #ranked #rank",
+     "canale": "Topzy Ranks",
+     "iscritti": 2960,
+     "views": 2251007,
+     "vpd": 382778,
+     "xCanale": 65.2,
+     "durata": 51,
+     "link": "https://www.youtube.com/shorts/V3BTSkBI3aQ"
+    },
+    {
+     "id": "6JuLfUD1o30",
+     "titolo": "Ranking: Top Iconic Relatable Funny Moments Of MM2🎮🔥🔥 #roblox #mm2 #foryou #fyp",
+     "canale": " Endless Us",
+     "iscritti": 9050,
+     "views": 2539325,
+     "vpd": 126465,
+     "xCanale": 62.2,
+     "durata": 143,
+     "link": "https://www.youtube.com/shorts/6JuLfUD1o30"
+    },
+    {
+     "id": "dU_2edlHyE8",
+     "titolo": "Ranking Best Roblox Literal Moments",
+     "canale": "ZoxBlox",
+     "iscritti": 11700,
+     "views": 2059570,
+     "vpd": 338242,
+     "xCanale": 61,
+     "durata": 24,
+     "link": "https://www.youtube.com/shorts/dU_2edlHyE8"
+    },
+    {
+     "id": "YUirmGowkXk",
+     "titolo": "\"Bro They Saved Me\" 😭 Craziest Roblox Police Chase #roblox #cars",
+     "canale": "XyborBlox",
+     "iscritti": 9330,
+     "views": 2478398,
+     "vpd": 63402,
+     "xCanale": 47.5,
+     "durata": 23,
+     "link": "https://www.youtube.com/shorts/YUirmGowkXk"
+    }
+   ],
+   "creditiUsati": 305,
+   "ricerca": "veloce"
+  },
+  {
+   "argomento": "games",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 4,
+   "esempiScoperta": [
+    {
+     "id": "ST-o40iW7p8",
+     "titolo": "Ranking The Funniest Christmas Family Games 🎄🎅",
+     "canale": "MaxiRanks",
+     "views": 19201765
+    },
+    {
+     "id": "2sR8mOhgeY4",
+     "titolo": "Ranking The Best OG Games #shorts #nostalgia #games #childhood",
+     "canale": "Express Ranks",
+     "views": 5128079
+    },
+    {
+     "id": "aS-GCrklTvQ",
+     "titolo": "Ranking The Best OG Games #shorts #nostalgia #games #childhood",
+     "canale": "Express Ranks",
+     "views": 1692180
+    }
+   ],
+   "voto": 63,
+   "giudizio": "Sì, vale la pena",
+   "tipo": "sicura",
+   "viralita": 39,
+   "opportunita": 71,
+   "replicabilita": 100,
+   "andamento": "cala",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "nonControllato",
+   "shorts": 40,
+   "canaliTrovati": 29,
+   "viewsTipicheNormale": 83388,
+   "durataMigliori": 44,
+   "piccoliSopra10k": {
+    "quanti": 7,
+    "su": 7
+   },
+   "paroleForti": [
+    "funniest",
+    "christmas"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "il tema sta calando",
+     "punti": -7
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "V3BTSkBI3aQ",
+     "titolo": "Ranking The Funniest Mimic Party Moments 😂💀 #shorts #mimicparty #roblox #ranking #ranked #rank",
+     "canale": "Topzy Ranks",
+     "iscritti": 2960,
+     "views": 2250296,
+     "vpd": 382657,
+     "xCanale": 65.2,
+     "durata": 51,
+     "link": "https://www.youtube.com/shorts/V3BTSkBI3aQ"
+    },
+    {
+     "id": "5pYCjVUVT3k",
+     "titolo": "Ranking The best OG Mobile Games #nostalgia #games #childhood",
+     "canale": "Sneak Peek",
+     "iscritti": 18900,
+     "views": 6792975,
+     "vpd": 1112253,
+     "xCanale": 47.6,
+     "durata": 51,
+     "link": "https://www.youtube.com/shorts/5pYCjVUVT3k"
+    },
+    {
+     "id": "AwSO2n8dBEU",
+     "titolo": "Ranking The Funniest VR Games Moments 😱 #shorts #vr #gaming #funny",
+     "canale": "RankNova",
+     "iscritti": 68500,
+     "views": 11977071,
+     "vpd": 807153,
+     "xCanale": 33,
+     "durata": 18,
+     "link": "https://www.youtube.com/shorts/AwSO2n8dBEU"
+    },
+    {
+     "id": "bxVt6EvQ1dY",
+     "titolo": "Ranking the BEST OG Gaming Encounters! 🥹💔",
+     "canale": "Mr.Pibble Ranks",
+     "iscritti": 169000,
+     "views": 8716752,
+     "vpd": 2053324,
+     "xCanale": 26.1,
+     "durata": 79,
+     "link": "https://www.youtube.com/shorts/bxVt6EvQ1dY"
+    },
+    {
+     "id": "EVnRAa7oVWk",
+     "titolo": "Ranking BEST VR GAMES Moments (Pt.3)",
+     "canale": "RankByEysi",
+     "iscritti": 2720,
+     "views": 7189088,
+     "vpd": 1832796,
+     "xCanale": 26.1,
+     "durata": 20,
+     "link": "https://www.youtube.com/shorts/EVnRAa7oVWk"
+    }
+   ],
+   "creditiUsati": 304,
+   "ricerca": "veloce"
+  },
+  {
+   "argomento": "relatable",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 12,
+   "esempiScoperta": [
+    {
+     "id": "gwRUPjecQ_o",
+     "titolo": "Ranking Best Relatable Random Moments (Part.58)",
+     "canale": "Mirkee",
+     "views": 878543
+    },
+    {
+     "id": "jYEIo8BGxzw",
+     "titolo": "Ranking The Best Relatable Friend Moments 😱😂",
+     "canale": "IRankedPOV",
+     "views": 1496339
+    },
+    {
+     "id": "wteesSdv0qQ",
+     "titolo": "Ranking Best Relatable Christmas Moments",
+     "canale": "Lowkey Goated",
+     "views": 591466
+    }
+   ],
+   "voto": 63,
+   "giudizio": "Sì, vale la pena",
+   "tipo": "sicura",
+   "viralita": 40,
+   "opportunita": 69,
+   "replicabilita": 82,
+   "andamento": "stabile",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "forse",
+   "shorts": 131,
+   "canaliTrovati": 59,
+   "viewsTipicheNormale": 38500,
+   "durataMigliori": 51,
+   "piccoliSopra10k": {
+    "quanti": 15,
+    "su": 18
+   },
+   "paroleForti": [
+    "school",
+    "childhood",
+    "friend"
+   ],
+   "aggiustamenti": [],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "6JuLfUD1o30",
+     "titolo": "Ranking: Top Iconic Relatable Funny Moments Of MM2🎮🔥🔥 #roblox #mm2 #foryou #fyp",
+     "canale": " Endless Us",
+     "iscritti": 9050,
+     "views": 2539325,
+     "vpd": 126465,
+     "xCanale": 62.2,
+     "durata": 143,
+     "link": "https://www.youtube.com/shorts/6JuLfUD1o30"
+    },
+    {
+     "id": "urxSMuYRsKg",
+     "titolo": "Ranking The Most Relatable Friend Moments Pt. 2",
+     "canale": "MrRelatableRanks",
+     "iscritti": 14900,
+     "views": 3289909,
+     "vpd": 65087,
+     "xCanale": 56.2,
+     "durata": 35,
+     "link": "https://www.youtube.com/shorts/urxSMuYRsKg"
+    },
+    {
+     "id": "Maa26o1aG1I",
+     "titolo": "Ranking Relatable Friend Moments🙏",
+     "canale": "Robn ranked",
+     "iscritti": 18600,
+     "views": 7242384,
+     "vpd": 386520,
+     "xCanale": 40.9,
+     "durata": 62,
+     "link": "https://www.youtube.com/shorts/Maa26o1aG1I"
+    },
+    {
+     "id": "rIgZyKucXto",
+     "titolo": "Ranking Roblox Relatable Funny Moments😂😛 #fyp #foryou #couplevibes  #funnyvideos #relatableaf",
+     "canale": "RubyMoon",
+     "iscritti": 25100,
+     "views": 3703149,
+     "vpd": 177105,
+     "xCanale": 40.6,
+     "durata": 175,
+     "link": "https://www.youtube.com/shorts/rIgZyKucXto"
+    },
+    {
+     "id": "N-iHugR4t_w",
+     "titolo": "Ranking The Most Relatable Childhood Moments 😂😭 (  Part 13 )",
+     "canale": "Luffytaro",
+     "iscritti": 64800,
+     "views": 3283584,
+     "vpd": 55085,
+     "xCanale": 27.8,
+     "durata": 48,
+     "link": "https://www.youtube.com/shorts/N-iHugR4t_w"
+    }
+   ],
+   "creditiUsati": 305,
+   "ricerca": "veloce"
+  },
+  {
+   "argomento": "cats",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 18,
+   "esempiScoperta": [
+    {
+     "id": "hXb-aUUo5dQ",
+     "titolo": "Crazy cat moments🤣😂 #shorts #viralshorts #ranking #cats #funnycatreaction",
+     "canale": "VIP Agent Team",
+     "views": 3400545
+    },
+    {
+     "id": "A_5DycMDwJ0",
+     "titolo": "Ranking Funniest Cat Moments🤣🐈",
+     "canale": "TierZilla",
+     "views": 853112
+    },
+    {
+     "id": "fshtJzsx2v0",
+     "titolo": "These cats have way too much confidence 😂🐱 #funny #ranking #cat #moments #funnycats #dancingcat",
+     "canale": "Rank With Arthur",
+     "views": 737742
+    }
+   ],
+   "voto": 55,
+   "giudizio": "Da provare",
+   "tipo": "prova",
+   "viralita": 50,
+   "opportunita": 66,
+   "replicabilita": 57,
+   "andamento": "cala",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "si",
+   "shorts": 103,
+   "canaliTrovati": 77,
+   "viewsTipicheNormale": 10898,
+   "durataMigliori": 28,
+   "piccoliSopra10k": {
+    "quanti": 16,
+    "su": 36
+   },
+   "paroleForti": [
+    "core",
+    "funniest"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "il tema sta calando",
+     "punti": -7
+    },
+    {
+     "motivo": "funziona in più lingue: si capisce senza parole",
+     "punti": 5
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "dYDA5VG-gVI",
+     "titolo": "FUNNIEST CAT MOMENTS  PART 2 #trending #cats #ranking",
+     "canale": "𝐂𝐀𝐓𝐍𝐀𝐏 🦌",
+     "iscritti": 8600,
+     "views": 4930882,
+     "vpd": 571189,
+     "xCanale": 597.7,
+     "durata": 34,
+     "link": "https://www.youtube.com/shorts/dYDA5VG-gVI"
+    },
+    {
+     "id": "TOeInzpZBxY",
+     "titolo": "Ranking Cats Understanding Humans 😂 | #shorts #cats",
+     "canale": "NishiX2",
+     "iscritti": 1930,
+     "views": 896028,
+     "vpd": 178570,
+     "xCanale": 193.1,
+     "durata": 52,
+     "link": "https://www.youtube.com/shorts/TOeInzpZBxY"
+    },
+    {
+     "id": "hXb-aUUo5dQ",
+     "titolo": "Crazy cat moments🤣😂 #shorts #viralshorts #ranking #cats #funnycatreaction",
+     "canale": "VIP Agent Team",
+     "iscritti": 6720,
+     "views": 3400545,
+     "vpd": 1151298,
+     "xCanale": 109.7,
+     "durata": 44,
+     "link": "https://www.youtube.com/shorts/hXb-aUUo5dQ"
+    },
+    {
+     "id": "GFMt0B4IGjI",
+     "titolo": "Ranking de los momentos más graciosos de gatos🐱",
+     "canale": "CaligorTV",
+     "iscritti": 117000,
+     "views": 35072196,
+     "vpd": 678744,
+     "xCanale": 107.7,
+     "durata": 28,
+     "link": "https://www.youtube.com/shorts/GFMt0B4IGjI"
+    },
+    {
+     "id": "9RVM20YpQVU",
+     "titolo": "Ranking Cats Who Think They're WWE Superstars 😂🐱💥 #funnycats  #animals",
+     "canale": "ROGX",
+     "iscritti": 4760,
+     "views": 3011535,
+     "vpd": 59102,
+     "xCanale": 43.9,
+     "durata": 39,
+     "link": "https://www.youtube.com/shorts/9RVM20YpQVU"
+    }
+   ],
+   "creditiUsati": 305,
+   "ricerca": "veloce"
+  },
+  {
+   "argomento": "basketball",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 5,
+   "esempiScoperta": [
+    {
+     "id": "u77nvgCxMfQ",
+     "titolo": "Ranking Basketball Student Section Moments 😮",
+     "canale": "BuzzerBeaters",
+     "views": 18530257
+    },
+    {
+     "id": "Ii0AhLeYZNQ",
+     "titolo": "Ranking The Best Basketball Walkouts 💀",
+     "canale": "BuzzerBeaters",
+     "views": 1546148
+    },
+    {
+     "id": "8dAZiyywM_Y",
+     "titolo": "Ranking Funniest Women’s Basketball Moments!",
+     "canale": "Sports Moment Ranked",
+     "views": 2439338
+    }
+   ],
+   "voto": 48,
+   "giudizio": "Da provare",
+   "tipo": "prova",
+   "viralita": 43,
+   "opportunita": 62,
+   "replicabilita": 60,
+   "andamento": "cala",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "nonControllato",
+   "shorts": 99,
+   "canaliTrovati": 66,
+   "viewsTipicheNormale": 24475,
+   "durataMigliori": 38,
+   "piccoliSopra10k": {
+    "quanti": 13,
+    "su": 26
+   },
+   "paroleForti": [
+    "funniest"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "il tema sta calando",
+     "punti": -7
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "XC0YQofsrZg",
+     "titolo": "Ranking Insane Buzzer Beaters😮‍💨🥶#basketball #buzzerbeater",
+     "canale": "ClipDose",
+     "iscritti": 4990,
+     "views": 9749423,
+     "vpd": 245089,
+     "xCanale": 198,
+     "durata": 23,
+     "link": "https://www.youtube.com/shorts/XC0YQofsrZg"
+    },
+    {
+     "id": "Oojyh2Alfi4",
+     "titolo": "RANKING IMPOSSIBLE PASSES💀​🎯​",
+     "canale": "PeakRankingClips",
+     "iscritti": 6510,
+     "views": 9969814,
+     "vpd": 204893,
+     "xCanale": 93.5,
+     "durata": 26,
+     "link": "https://www.youtube.com/shorts/Oojyh2Alfi4"
+    },
+    {
+     "id": "Y1V6LddUYII",
+     "titolo": "Ranking top 5 craziest fam moments #ranking #basketball #usashorts #youtubeshorts",
+     "canale": "NARRATIQ Zone",
+     "iscritti": 4140,
+     "views": 1329688,
+     "vpd": 109914,
+     "xCanale": 61.4,
+     "durata": 89,
+     "link": "https://www.youtube.com/shorts/Y1V6LddUYII"
+    },
+    {
+     "id": "eLDhV2b7kN4",
+     "titolo": "Ranking Best Basketball Moments🏀",
+     "canale": "Blue Rush Ranks",
+     "iscritti": 12600,
+     "views": 2954669,
+     "vpd": 213532,
+     "xCanale": 49.5,
+     "durata": 65,
+     "link": "https://www.youtube.com/shorts/eLDhV2b7kN4"
+    },
+    {
+     "id": "Rzg0TOJsA3k",
+     "titolo": "Ranking the Best Basketball Moments (Wait for #1!) 🏀🔥 #shorts #basketball #nba",
+     "canale": "Moments Guys",
+     "iscritti": 15400,
+     "views": 7743690,
+     "vpd": 298728,
+     "xCanale": 34.4,
+     "durata": 38,
+     "link": "https://www.youtube.com/shorts/Rzg0TOJsA3k"
+    }
+   ],
+   "creditiUsati": 305,
+   "ricerca": "veloce"
+  },
+  {
+   "argomento": "football",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 6,
+   "esempiScoperta": [
+    {
+     "id": "Ir-y_CI7aWQ",
+     "titolo": "Ranking Football Peak Viral Moment! #usa #soccer #football",
+     "canale": "MrAura!",
+     "views": 2227768
+    },
+    {
+     "id": "QTceEUKYZYE",
+     "titolo": "Ranking Best Football Walkout Moments 😯",
+     "canale": "ZedBall",
+     "views": 1913736
+    },
+    {
+     "id": "v0IO4mDxawA",
+     "titolo": "Ranking jump football - Part 2 😃",
+     "canale": "Rank Kyron",
+     "views": 1638046
+    }
+   ],
+   "voto": 41,
+   "giudizio": "Da provare",
+   "tipo": "prova",
+   "viralita": 34,
+   "opportunita": 57,
+   "replicabilita": 53,
+   "andamento": "cala",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "forse",
+   "shorts": 140,
+   "canaliTrovati": 86,
+   "viewsTipicheNormale": 23117,
+   "durataMigliori": 39,
+   "piccoliSopra10k": {
+    "quanti": 8,
+    "su": 24
+   },
+   "paroleForti": [
+    "funniest",
+    "craziest",
+    "soccer",
+    "insane",
+    "wholesome"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "il tema sta calando",
+     "punti": -7
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "DkVqQ5AG1JE",
+     "titolo": "Ranking the Best Animal Football Players 🐱#shorts",
+     "canale": "EFXPro",
+     "iscritti": 4970,
+     "views": 2575490,
+     "vpd": 52818,
+     "xCanale": 96.7,
+     "durata": 46,
+     "link": "https://www.youtube.com/shorts/DkVqQ5AG1JE"
+    },
+    {
+     "id": "vQiCn7BxBTE",
+     "titolo": "Top 10 Players Who Could Win the Super Ballon d’Or 🐐🔥#SuperBallonDor #Ronaldo #Messi #footballfacts",
+     "canale": "VITO",
+     "iscritti": 5770,
+     "views": 1319097,
+     "vpd": 23535,
+     "xCanale": 60.2,
+     "durata": 81,
+     "link": "https://www.youtube.com/shorts/vQiCn7BxBTE"
+    },
+    {
+     "id": "C1_sMVHwTVw",
+     "titolo": "Ranking Funniest Football Moments🌟",
+     "canale": "Dodik",
+     "iscritti": 10600,
+     "views": 11169394,
+     "vpd": 193235,
+     "xCanale": 41.3,
+     "durata": 42,
+     "link": "https://www.youtube.com/shorts/C1_sMVHwTVw"
+    },
+    {
+     "id": "QfFmfMdnS0I",
+     "titolo": "Ranking Best Girls Soccer Moments 😭#soccer #football #usa",
+     "canale": "ZADRANKS",
+     "iscritti": 70100,
+     "views": 3821803,
+     "vpd": 115646,
+     "xCanale": 38.1,
+     "durata": 18,
+     "link": "https://www.youtube.com/shorts/QfFmfMdnS0I"
+    },
+    {
+     "id": "x8FeyLhd8po",
+     "titolo": "Ranking Best World Cup Teams 🤣 #shorts #worldcup #soccer #memes #football",
+     "canale": "Carty Ranks",
+     "iscritti": 10100,
+     "views": 3325814,
+     "vpd": 65570,
+     "xCanale": 30.9,
+     "durata": 72,
+     "link": "https://www.youtube.com/shorts/x8FeyLhd8po"
+    }
+   ],
+   "creditiUsati": 305,
+   "ricerca": "veloce"
+  },
+  {
+   "argomento": "family",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 4,
+   "esempiScoperta": [
+    {
+     "id": "ST-o40iW7p8",
+     "titolo": "Ranking The Funniest Christmas Family Games 🎄🎅",
+     "canale": "MaxiRanks",
+     "views": 19201765
+    },
+    {
+     "id": "B1tM5lquH-8",
+     "titolo": "RANKING TOP 4 FUNNY MOMENTS ON FAMILY GUY CORE #ranking #familyguy  #memes  #funny",
+     "canale": "Memes On Repeat",
+     "views": 851840
+    },
+    {
+     "id": "HtRMAqaMTTE",
+     "titolo": "Ranking Top 5 times Family Guy RUINED childhood cartoons🤣",
+     "canale": "CozyRankz",
+     "views": 160068
+    }
+   ],
+   "voto": 39,
+   "giudizio": "Meglio di no",
+   "tipo": "no",
+   "viralita": 34,
+   "opportunita": 52,
+   "replicabilita": 100,
+   "andamento": "morendo",
+   "sicurezza": "verde",
+   "motiviRischio": [
+    "risse e botte"
+   ],
+   "senzaLingua": "forse",
+   "shorts": 20,
+   "canaliTrovati": 17,
+   "viewsTipicheNormale": 46906,
+   "durataMigliori": 31,
+   "piccoliSopra10k": {
+    "quanti": 6,
+    "su": 7
+   },
+   "paroleForti": [
+    "funniest",
+    "cutest",
+    "baby",
+    "christmas"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "il tema sta morendo",
+     "punti": -15
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "LRpkR1SFzBc",
+     "titolo": "Ranking Top 5 Funniest Baby Moments 😂",
+     "canale": "Timis_Dreamis",
+     "iscritti": 20400,
+     "views": 7872396,
+     "vpd": 1503799,
+     "xCanale": 42.7,
+     "durata": 48,
+     "link": "https://www.youtube.com/shorts/LRpkR1SFzBc"
+    },
+    {
+     "id": "gP34-bnWdzE",
+     "titolo": "Ranking Funniest Christmas Gift Reactions (#1 😭)",
+     "canale": "Did It Pass?",
+     "iscritti": 7750,
+     "views": 11171403,
+     "vpd": 561145,
+     "xCanale": 34,
+     "durata": 25,
+     "link": "https://www.youtube.com/shorts/gP34-bnWdzE"
+    },
+    {
+     "id": "RJl-lv8wQ6k",
+     "titolo": "Ranking Cutest Baby Responses Ever (First Word Edition)",
+     "canale": "Rankszy",
+     "iscritti": 94800,
+     "views": 16665009,
+     "vpd": 420483,
+     "xCanale": 11.8,
+     "durata": 26,
+     "link": "https://www.youtube.com/shorts/RJl-lv8wQ6k"
+    },
+    {
+     "id": "ywKfTedaMNM",
+     "titolo": "Ranking Funniest Baby Moments",
+     "canale": "Baby Mila Daily",
+     "iscritti": 1680,
+     "views": 158513,
+     "vpd": 30900,
+     "xCanale": 7.6,
+     "durata": 47,
+     "link": "https://www.youtube.com/shorts/ywKfTedaMNM"
+    },
+    {
+     "id": "D4bBviZkGaw",
+     "titolo": "Ranking the Funniest Sleeping Baby Moments 😴👶 #funny #sleepingbaby",
+     "canale": "Topnado",
+     "iscritti": 258000,
+     "views": 12175508,
+     "vpd": 1629940,
+     "xCanale": 7.1,
+     "durata": 31,
+     "link": "https://www.youtube.com/shorts/D4bBviZkGaw"
+    }
+   ],
+   "creditiUsati": 304,
+   "ricerca": "veloce"
+  },
+  {
+   "argomento": "chicken",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 6,
+   "esempiScoperta": [
+    {
+     "id": "-rKqhiCyLG4",
+     "titolo": "Ranking The Funniest Chicken Scream",
+     "canale": "Zeeker Shorts",
+     "views": 3694027
+    },
+    {
+     "id": "XtHdKgKJvPk",
+     "titolo": "Ranking Funniest Chicken Screaming Moments (Pt-27) 😂",
+     "canale": "Eye Rank",
+     "views": 1861945
+    },
+    {
+     "id": "mEJL3CfFDS8",
+     "titolo": "Ranking Funniest Chicken Scream",
+     "canale": "RankelyX",
+     "views": 1593541
+    }
+   ],
+   "voto": 39,
+   "giudizio": "Meglio di no",
+   "tipo": "no",
+   "viralita": 44,
+   "opportunita": 79,
+   "replicabilita": 55,
+   "andamento": "morendo",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "forse",
+   "shorts": 132,
+   "canaliTrovati": 87,
+   "viewsTipicheNormale": 28750,
+   "durataMigliori": 24,
+   "piccoliSopra10k": {
+    "quanti": 28,
+    "su": 43
+   },
+   "paroleForti": [
+    "funniest",
+    "scream",
+    "screaming"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "il tema sta morendo",
+     "punti": -15
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "SElfc3Gw_JQ",
+     "titolo": "ranking the funnest chicken screaming moments #viral #memes",
+     "canale": "IAM CRIZ",
+     "iscritti": 840,
+     "views": 1452690,
+     "vpd": 212628,
+     "xCanale": 291.3,
+     "durata": 15,
+     "link": "https://www.youtube.com/shorts/SElfc3Gw_JQ"
+    },
+    {
+     "id": "p_1HxU2XqZs",
+     "titolo": "Ranking Funniest Chicken Screaming (part 22) #shorts #funny #comedy",
+     "canale": "Nazim Hassan",
+     "iscritti": 5010,
+     "views": 1466601,
+     "vpd": 467374,
+     "xCanale": 116.7,
+     "durata": 63,
+     "link": "https://www.youtube.com/shorts/p_1HxU2XqZs"
+    },
+    {
+     "id": "yYMddmw1m9s",
+     "titolo": "Ranking of The Funniest Chicken Scream🤣 #funniestvideo #funnyshorts #funny",
+     "canale": "HikarXZen",
+     "iscritti": 2930,
+     "views": 1327966,
+     "vpd": 152085,
+     "xCanale": 103,
+     "durata": 22,
+     "link": "https://www.youtube.com/shorts/yYMddmw1m9s"
+    },
+    {
+     "id": "lrj0mDWG40Q",
+     "titolo": "Ranking Funniest Chicken Scream(toothless edition )🤧",
+     "canale": "Rankely _1",
+     "iscritti": 34500,
+     "views": 31968305,
+     "vpd": 680396,
+     "xCanale": 54.8,
+     "durata": 24,
+     "link": "https://www.youtube.com/shorts/lrj0mDWG40Q"
+    },
+    {
+     "id": "eHzUH3X9FoY",
+     "titolo": "Ranking The Funniest Chicken Scream 😂#shorts #funny",
+     "canale": "ZigX FF",
+     "iscritti": 5590,
+     "views": 919264,
+     "vpd": 109354,
+     "xCanale": 47.8,
+     "durata": 21,
+     "link": "https://www.youtube.com/shorts/eHzUH3X9FoY"
+    }
+   ],
+   "creditiUsati": 305,
+   "ricerca": "veloce"
+  },
+  {
+   "argomento": "times",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 2,
+   "esempiScoperta": [
+    {
+     "id": "LvO4PTvYT78",
+     "titolo": "He Betrayed Me 300 Times. It Made Me SSS Rank (Part 2)",
+     "canale": "Kainoweft",
+     "views": 6520395
+    },
+    {
+     "id": "HtRMAqaMTTE",
+     "titolo": "Ranking Top 5 times Family Guy RUINED childhood cartoons🤣",
+     "canale": "CozyRankz",
+     "views": 160068
+    }
+   ],
+   "voto": 37,
+   "giudizio": "Meglio di no",
+   "tipo": "no",
+   "viralita": 73,
+   "opportunita": 34,
+   "replicabilita": 3,
+   "andamento": "nonTrovato",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "forse",
+   "shorts": 33,
+   "canaliTrovati": 31,
+   "viewsTipicheNormale": 1379,
+   "durataMigliori": 37,
+   "piccoliSopra10k": {
+    "quanti": 9,
+    "su": 29
+   },
+   "paroleForti": [],
+   "aggiustamenti": [],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "LdB2H3WBbs4",
+     "titolo": "5 Times Dogs Had Zero Survival Instincts 💀#funnyanimals #ranking",
+     "canale": "Rank & Laugh",
+     "iscritti": 1860,
+     "views": 1566349,
+     "vpd": 47789,
+     "xCanale": 35.2,
+     "durata": 29,
+     "link": "https://www.youtube.com/shorts/LdB2H3WBbs4"
+    },
+    {
+     "id": "CBF2a0_D7ec",
+     "titolo": "Top 3 WORST times to be BRICKED #ranking #funny #tierlist #top5",
+     "canale": "CG3 Games",
+     "iscritti": 50900,
+     "views": 1955636,
+     "vpd": 35141,
+     "xCanale": 31.2,
+     "durata": 117,
+     "link": "https://www.youtube.com/shorts/CBF2a0_D7ec"
+    },
+    {
+     "id": "7OyNJFOnQ6s",
+     "titolo": "3 Times Obama Roasted the Press | Ranked",
+     "canale": "Night Log",
+     "iscritti": 135,
+     "views": 88272,
+     "vpd": 15574,
+     "xCanale": 3.3,
+     "durata": 64,
+     "link": "https://www.youtube.com/shorts/7OyNJFOnQ6s"
+    },
+    {
+     "id": "PFFjzim6sco",
+     "titolo": "Ranking Times Doakes Was 100% RIGHT",
+     "canale": "KurczioRanks",
+     "iscritti": 55,
+     "views": 63994,
+     "vpd": 9081,
+     "xCanale": 2.5,
+     "durata": 66,
+     "link": "https://www.youtube.com/shorts/PFFjzim6sco"
+    },
+    {
+     "id": "eweGVvUwYfc",
+     "titolo": "Times Family Guy Characters Were Skiny",
+     "canale": "Crumb Head ",
+     "iscritti": 627,
+     "views": 89558,
+     "vpd": 15008,
+     "xCanale": 1,
+     "durata": 37,
+     "link": "https://www.youtube.com/shorts/eweGVvUwYfc"
+    }
+   ],
+   "creditiUsati": 304,
+   "ricerca": "veloce"
+  },
+  {
+   "argomento": "snowball",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 4,
+   "esempiScoperta": [
+    {
+     "id": "1_tGQ4EYVQo",
+     "titolo": "Ranking Funniest Snowball Fight Moments❄️",
+     "canale": "Barry Ranks",
+     "views": 7233478
+    },
+    {
+     "id": "JEGynUcFKnM",
+     "titolo": "Ranking Funniest Snowball Fight Moments.",
+     "canale": "KairoRanks11",
+     "views": 1229208
+    },
+    {
+     "id": "G7guOnR9XTI",
+     "titolo": "Ranking Funniest Snowball Fight Moments #shorts #funny #shortsfeed",
+     "canale": "Rank Angel",
+     "views": 38039
+    }
+   ],
+   "voto": 35,
+   "giudizio": "Meglio di no",
+   "tipo": "no",
+   "viralita": 84,
+   "opportunita": 46,
+   "replicabilita": 19,
+   "andamento": "cresce",
+   "sicurezza": "rosso",
+   "motiviRischio": [
+    "risse e botte"
+   ],
+   "senzaLingua": "nonControllato",
+   "shorts": 131,
+   "canaliTrovati": 125,
+   "viewsTipicheNormale": 5088,
+   "durataMigliori": 33,
+   "piccoliSopra10k": {
+    "quanti": 13,
+    "su": 35
+   },
+   "paroleForti": [
+    "fight",
+    "funniest",
+    "fights",
+    "wait"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "tema a rischio per le regole di YouTube",
+     "punti": -20
+    },
+    {
+     "motivo": "il tema sta crescendo",
+     "punti": 5
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "aje0rpH21oo",
+     "titolo": "Ranking The Craziest Snowball Moments ❄️",
+     "canale": "Moxo Ranks",
+     "iscritti": 161,
+     "views": 316157,
+     "vpd": 20040,
+     "xCanale": 22.8,
+     "durata": 30,
+     "link": "https://www.youtube.com/shorts/aje0rpH21oo"
+    },
+    {
+     "id": "P4aiBSpHgwM",
+     "titolo": "RANKING FUNNIEST SNOWBALL MOMENTS!",
+     "canale": "Blop",
+     "iscritti": 8950,
+     "views": 469004,
+     "vpd": 15628,
+     "xCanale": 2.9,
+     "durata": 30,
+     "link": "https://www.youtube.com/shorts/P4aiBSpHgwM"
+    },
+    {
+     "id": "foiUgLRArkA",
+     "titolo": "Ranking The Best of Snowball Moments ⚪",
+     "canale": "Rankbongo",
+     "iscritti": 34000,
+     "views": 1061585,
+     "vpd": 36929,
+     "xCanale": 2.3,
+     "durata": 40,
+     "link": "https://www.youtube.com/shorts/foiUgLRArkA"
+    },
+    {
+     "id": "tE5mTtm3K78",
+     "titolo": "Ranking The Best Snowball Moments",
+     "canale": "pickymaster",
+     "iscritti": 23,
+     "views": 59957,
+     "vpd": 5053,
+     "xCanale": 2,
+     "durata": 24,
+     "link": "https://www.youtube.com/shorts/tE5mTtm3K78"
+    },
+    {
+     "id": "W9vntp97k2g",
+     "titolo": "Ranking Best Snowball Moments ⚪️",
+     "canale": "Omlet",
+     "iscritti": 36700,
+     "views": 1096600,
+     "vpd": 36534,
+     "xCanale": 1.8,
+     "durata": 29,
+     "link": "https://www.youtube.com/shorts/W9vntp97k2g"
+    }
+   ],
+   "creditiUsati": 306,
+   "ricerca": "veloce"
+  },
+  {
+   "argomento": "kick",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 2,
+   "esempiScoperta": [
+    {
+     "id": "IIeyT8TvwtI",
+     "titolo": "Ranking the Best Kick the buddy edits #kickthebuddy #edits",
+     "canale": "smashroblox ",
+     "views": 3116841
+    },
+    {
+     "id": "PrPt8SGx2O4",
+     "titolo": "Ranking the Best Kick the Buddy Edits",
+     "canale": "Dopa Dolkin 2",
+     "views": 1385389
+    }
+   ],
+   "voto": 31,
+   "giudizio": "Meglio di no",
+   "tipo": "no",
+   "viralita": 39,
+   "opportunita": 19,
+   "replicabilita": 53,
+   "andamento": "cala",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "nonControllato",
+   "shorts": 46,
+   "canaliTrovati": 37,
+   "viewsTipicheNormale": 1404,
+   "durataMigliori": 26,
+   "piccoliSopra10k": {
+    "quanti": 5,
+    "su": 18
+   },
+   "paroleForti": [
+    "funniest",
+    "headset",
+    "buddy",
+    "edits"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "il tema sta calando",
+     "punti": -7
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "cLiInwHtTvk",
+     "titolo": "Ranking The FUNNIEST VR Fails EVER! (#1 Kicked Him Mid-Game 💀) #shorts #vr",
+     "canale": "ViralClipzer",
+     "iscritti": 2070,
+     "views": 2538111,
+     "vpd": 47252,
+     "xCanale": 34,
+     "durata": 25,
+     "link": "https://www.youtube.com/shorts/cLiInwHtTvk"
+    },
+    {
+     "id": "hW16ytZqvOY",
+     "titolo": "Ranking The Funniest VR Headset Moments 😂 #shorts #vr #vrfails #gaming",
+     "canale": "CrazoVibe ",
+     "iscritti": 83600,
+     "views": 31462032,
+     "vpd": 2112702,
+     "xCanale": 21.1,
+     "durata": 33,
+     "link": "https://www.youtube.com/shorts/hW16ytZqvOY"
+    },
+    {
+     "id": "EAlIvQuUGSA",
+     "titolo": "Ranking The Funniest VR Headset Moments 😂 #shorts #vr #vrfails #gaming",
+     "canale": "Yoshh_Aura",
+     "iscritti": 5310,
+     "views": 9705020,
+     "vpd": 464789,
+     "xCanale": 17.9,
+     "durata": 20,
+     "link": "https://www.youtube.com/shorts/EAlIvQuUGSA"
+    },
+    {
+     "id": "IIeyT8TvwtI",
+     "titolo": "Ranking the Best Kick the buddy edits #kickthebuddy #edits",
+     "canale": "smashroblox ",
+     "iscritti": 58700,
+     "views": 3116841,
+     "vpd": 3116841,
+     "xCanale": 17.3,
+     "durata": 45,
+     "link": "https://www.youtube.com/shorts/IIeyT8TvwtI"
+    },
+    {
+     "id": "ewOZVyRs7H8",
+     "titolo": "Ranking The Funniest VR Games Moments 😂 #shorts #vr #gaming",
+     "canale": "Rankings Trend's",
+     "iscritti": 89400,
+     "views": 7850819,
+     "vpd": 374492,
+     "xCanale": 16.6,
+     "durata": 26,
+     "link": "https://www.youtube.com/shorts/ewOZVyRs7H8"
+    }
+   ],
+   "creditiUsati": 304,
+   "ricerca": "veloce"
+  },
+  {
+   "argomento": "section",
+   "fonte": "scoperta",
+   "canaliNellaScoperta": 2,
+   "esempiScoperta": [
+    {
+     "id": "u77nvgCxMfQ",
+     "titolo": "Ranking Basketball Student Section Moments 😮",
+     "canale": "BuzzerBeaters",
+     "views": 18530257
+    },
+    {
+     "id": "FyiHLcLmjgo",
+     "titolo": "Ranking Football Fans Section Moments! #usa #soccer #football",
+     "canale": "MrAura!",
+     "views": 105369
+    }
+   ],
+   "voto": 25,
+   "giudizio": "Meglio di no",
+   "tipo": "no",
+   "viralita": 23,
+   "opportunita": 13,
+   "replicabilita": 79,
+   "andamento": "morendo",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "nonControllato",
+   "shorts": 53,
+   "canaliTrovati": 37,
+   "viewsTipicheNormale": 67315,
+   "durataMigliori": 55,
+   "piccoliSopra10k": {
+    "quanti": 1,
+    "su": 6
+   },
+   "paroleForti": [
+    "student",
+    "craziest",
+    "basketball"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "il tema sta morendo",
+     "punti": -15
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "u77nvgCxMfQ",
+     "titolo": "Ranking Basketball Student Section Moments 😮",
+     "canale": "BuzzerBeaters",
+     "iscritti": 492000,
+     "views": 18545941,
+     "vpd": 7650094,
+     "xCanale": 8.8,
+     "durata": 45,
+     "link": "https://www.youtube.com/shorts/u77nvgCxMfQ"
+    },
+    {
+     "id": "WEbVXgj09WY",
+     "titolo": "Ranking Roman Reigns Craziest Spear Pt1",
+     "canale": "WrestleVibe",
+     "iscritti": 15500,
+     "views": 73170,
+     "vpd": 2523,
+     "xCanale": 5.9,
+     "durata": 26,
+     "link": "https://www.youtube.com/shorts/WEbVXgj09WY"
+    },
+    {
+     "id": "o1Z0sqOQKWE",
+     "titolo": "Ranking Best EPIC SLAPSTICK Moments#friends #band #percussion #sleighride #christmas",
+     "canale": "Laugh Check",
+     "iscritti": 24500,
+     "views": 1364630,
+     "vpd": 101488,
+     "xCanale": 3.1,
+     "durata": 71,
+     "link": "https://www.youtube.com/shorts/o1Z0sqOQKWE"
+    },
+    {
+     "id": "XWUqUU2JPIk",
+     "titolo": "Ranking Funniest Alligator Moments 😭💀 DON'T CHECK THE COMMENT SECTION",
+     "canale": "Chrissranking",
+     "iscritti": 3370,
+     "views": 135792,
+     "vpd": 2960,
+     "xCanale": 2.7,
+     "durata": 30,
+     "link": "https://www.youtube.com/shorts/XWUqUU2JPIk"
+    },
+    {
+     "id": "Jrr6XLg3ODI",
+     "titolo": "Ranking Basketball Student Section Moments 😮",
+     "canale": "Hoop",
+     "iscritti": 267,
+     "views": 343654,
+     "vpd": 235216,
+     "xCanale": 2.5,
+     "durata": 37,
+     "link": "https://www.youtube.com/shorts/Jrr6XLg3ODI"
+    }
+   ],
+   "creditiUsati": 303,
+   "ricerca": "veloce"
+  }
+ ],
+ "seguiti": [
+  {
+   "argomento": "lava",
+   "fonte": "seguito",
+   "voto": 38,
+   "giudizio": "Meglio di no",
+   "tipo": "no",
+   "viralita": 33,
+   "opportunita": 51,
+   "replicabilita": 61,
+   "andamento": "morendo",
+   "sicurezza": "verde",
+   "motiviRischio": [],
+   "senzaLingua": "si",
+   "shorts": 133,
+   "canaliTrovati": 89,
+   "viewsTipicheNormale": 1230,
+   "durataMigliori": 47,
+   "piccoliSopra10k": {
+    "quanti": 7,
+    "su": 32
+   },
+   "paroleForti": [
+    "thrown",
+    "into",
+    "craziest",
+    "coisas",
+    "wait"
+   ],
+   "aggiustamenti": [
+    {
+     "motivo": "il tema sta morendo",
+     "punti": -15
+    },
+    {
+     "motivo": "funziona in più lingue: si capisce senza parole",
+     "punti": 5
+    }
+   ],
+   "avvisi": [],
+   "modelli": [
+    {
+     "id": "ivUtkCJFGh0",
+     "titolo": "ranking the best moment lava",
+     "canale": "arumi_titut😝🎀",
+     "iscritti": 2530,
+     "views": 2738302,
+     "vpd": 66074,
+     "xCanale": 393,
+     "durata": 47,
+     "link": "https://www.youtube.com/shorts/ivUtkCJFGh0"
+    },
+    {
+     "id": "_dCvUYJF3HM",
+     "titolo": "ranking best moment Lava",
+     "canale": "Bartek Gabara",
+     "iscritti": 14500,
+     "views": 25573732,
+     "vpd": 481467,
+     "xCanale": 130.8,
+     "durata": 47,
+     "link": "https://www.youtube.com/shorts/_dCvUYJF3HM"
+    },
+    {
+     "id": "Lp1C0jL6DAw",
+     "titolo": "Ranking Dropping Unique Items Into Lava #usa #short #viral",
+     "canale": "WE_RANk ",
+     "iscritti": 3860,
+     "views": 6425425,
+     "vpd": 128350,
+     "xCanale": 113.1,
+     "durata": 25,
+     "link": "https://www.youtube.com/shorts/Lp1C0jL6DAw"
+    },
+    {
+     "id": "3OVolL_40rE",
+     "titolo": "Ranking The Craziest Lava Moment's Ever 🌋",
+     "canale": "TopX",
+     "iscritti": 2810,
+     "views": 1200772,
+     "vpd": 24134,
+     "xCanale": 82.9,
+     "durata": 65,
+     "link": "https://www.youtube.com/shorts/3OVolL_40rE"
+    },
+    {
+     "id": "6CzdGUalkU4",
+     "titolo": "Ranking the Craziest Lava Moments 🌋💀 #usa",
+     "canale": "Rayan Rynk",
+     "iscritti": 14100,
+     "views": 2285655,
+     "vpd": 45803,
+     "xCanale": 39.6,
+     "durata": 74,
+     "link": "https://www.youtube.com/shorts/6CzdGUalkU4"
+    }
+   ],
+   "creditiUsati": 305,
+   "ricerca": "veloce"
+  }
+ ],
+ "videoScoperti": 484,
+ "crediti": 8315,
+ "tetto": 9500,
+ "errori": []
+}
